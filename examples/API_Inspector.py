@@ -38,7 +38,10 @@ headers = {
     "User-Agent": "MyPythonApp/1.0"
 }
 
-url = "https://jsonplaceholder.typicode.com/users/1"
+host = "jsonplaceholder.typicode.com"
+path = "/users/1"
+
+url = f"https://{host}{path}"
 # Body can also be read directly from the browser
 
 # Inspect the API endpoint
